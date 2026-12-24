@@ -1,0 +1,11 @@
+
+# Local student database
+students.json
+
+# Python cache files
+__pycache__/
+*.py[cod]
+
+# Virtual environments
+venv/
+.venv/
